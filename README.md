@@ -48,3 +48,7 @@ Projeler genellikle `.ino` (Arduino kodu) dosyaları veya Tinkercad devre şemas
 
 ## Katkıda Bulunma
 Bu proje eğitim amaçlıdır. Herhangi bir hata fark ederseniz veya geliştirme öneriniz varsa Pull Request gönderebilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
