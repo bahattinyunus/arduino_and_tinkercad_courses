@@ -49,10 +49,12 @@ Projeler genellikle `.ino` (Arduino kodu) dosyaları veya Tinkercad devre şemas
 ## Katkıda Bulunma
 Bu proje eğitim amaçlıdır. Herhangi bir hata fark ederseniz veya geliştirme öneriniz varsa Pull Request gönderebilirsiniz.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-EDUCATION%20%26%20RESEARCH-059669?style=for-the-badge" alt="Education & Research" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
